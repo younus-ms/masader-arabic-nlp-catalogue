@@ -1,0 +1,226 @@
+{
+ "ok": true,
+ "errors": [],
+ "selftest": {
+  "errors": [],
+  "steps": 224,
+  "langs": {
+   "ar": {
+    "screens": {
+     "overview": {
+      "chars": 7769,
+      "charts": 1,
+      "tables": 1,
+      "explains": 13,
+      "figs": 0
+     },
+     "series": {
+      "chars": 3939,
+      "charts": 1,
+      "tables": 1,
+      "explains": 6,
+      "figs": 0
+     },
+     "compare": {
+      "chars": 3821,
+      "charts": 1,
+      "tables": 1,
+      "explains": 5,
+      "figs": 0
+     },
+     "simulate": {
+      "chars": 4206,
+      "charts": 1,
+      "tables": 1,
+      "explains": 5,
+      "figs": 0
+     },
+     "analyses": {
+      "chars": 59911,
+      "charts": 12,
+      "tables": 20,
+      "explains": 64,
+      "figs": 47
+     },
+     "sources": {
+      "chars": 12237,
+      "charts": 0,
+      "tables": 0,
+      "explains": 24,
+      "figs": 0
+     }
+    },
+    "analyses": 61,
+    "explains": 117,
+    "charts": 16,
+    "tables": 24,
+    "figs": 47,
+    "detailsOpened": 64,
+    "controls": 0,
+    "lang": "ar"
+   },
+   "en": {
+    "screens": {
+     "overview": {
+      "chars": 10268,
+      "charts": 1,
+      "tables": 1,
+      "explains": 13,
+      "figs": 0
+     },
+     "series": {
+      "chars": 4775,
+      "charts": 1,
+      "tables": 1,
+      "explains": 6,
+      "figs": 0
+     },
+     "compare": {
+      "chars": 4615,
+      "charts": 1,
+      "tables": 1,
+      "explains": 5,
+      "figs": 0
+     },
+     "simulate": {
+      "chars": 5035,
+      "charts": 1,
+      "tables": 1,
+      "explains": 5,
+      "figs": 0
+     },
+     "analyses": {
+      "chars": 74140,
+      "charts": 12,
+      "tables": 20,
+      "explains": 64,
+      "figs": 47
+     },
+     "sources": {
+      "chars": 15963,
+      "charts": 0,
+      "tables": 0,
+      "explains": 24,
+      "figs": 0
+     }
+    },
+    "analyses": 61,
+    "explains": 117,
+    "charts": 16,
+    "tables": 24,
+    "figs": 47,
+    "detailsOpened": 64,
+    "controls": 0,
+    "lang": "en"
+   }
+  },
+  "controls": null,
+  "printed": {
+   "ar": {
+    "F1": "57سجل",
+    "F2": "57سجل",
+    "F3": "127سجل",
+    "F9": "39سجل",
+    "F10": "296ساعة",
+    "F13": "45.8سجل/سنة",
+    "F14": "117.2سجل/سنة",
+    "F15": "2021–2025",
+    "F16": "111سجل",
+    "F17": "95سجل",
+    "F18": "1.20مهمة/سجل",
+    "F19": "2,021",
+    "F20": "755سجل",
+    "F21": "598سجل",
+    "F22": "17دولة",
+    "F23": "6دولة",
+    "F24": "1,071سجل",
+    "F25": "77سجل",
+    "F26": "45.7%",
+    "F27": "45,245ساعة",
+    "F28": "521,184,440,326",
+    "F29": "5سجل",
+    "F30": "4,686,910جملة",
+    "F31": "344سجل",
+    "F32": "27سجل",
+    "F33": "1,537إعلان",
+    "F34": "590إعلان",
+    "F35": "941سجل",
+    "F36": "23مهمة",
+    "F37": "801سجل",
+    "F38": "326سجل",
+    "F39": "183سجل",
+    "F40": "391سجل",
+    "F41": "640سجل",
+    "F42": "638سجل",
+    "F43": "12سجل",
+    "F44": "LDC",
+    "F45": "130سجل",
+    "F46": "137سجل",
+    "F47": "870سجل",
+    "F48": "370سجل",
+    "F49": "41رابط",
+    "F50": "8سجل",
+    "F51": "57سجل",
+    "F52": "8سجل",
+    "F53": "2سجل",
+    "F54": "1,164سجل"
+   },
+   "en": {
+    "F1": "57records",
+    "F2": "57records",
+    "F3": "127records",
+    "F9": "39records",
+    "F10": "296hours",
+    "F13": "45.8records/year",
+    "F14": "117.2records/year",
+    "F15": "2021–2025",
+    "F16": "111records",
+    "F17": "95records",
+    "F18": "1.20tasks/record",
+    "F19": "2,021",
+    "F20": "755records",
+    "F21": "598records",
+    "F22": "17countries",
+    "F23": "6countries",
+    "F24": "1,071records",
+    "F25": "77records",
+    "F26": "45.7%",
+    "F27": "45,245hours",
+    "F28": "521,184,440,326",
+    "F29": "5records",
+    "F30": "4,686,910sentences",
+    "F31": "344records",
+    "F32": "27records",
+    "F33": "1,537declarations",
+    "F34": "590declarations",
+    "F35": "941records",
+    "F36": "23tasks",
+    "F37": "801records",
+    "F38": "326records",
+    "F39": "183records",
+    "F40": "391records",
+    "F41": "640records",
+    "F42": "638records",
+    "F43": "12records",
+    "F44": "LDC",
+    "F45": "130records",
+    "F46": "137records",
+    "F47": "870records",
+    "F48": "370records",
+    "F49": "41links",
+    "F50": "8records",
+    "F51": "57records",
+    "F52": "8records",
+    "F53": "2records",
+    "F54": "1,164records"
+   }
+  },
+  "counts": {
+   "analyses": 61,
+   "sections": 8,
+   "records": 1164,
+   "screens": 6
+  }
+ },
+ "screens": {}
+}

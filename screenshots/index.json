@@ -1,0 +1,114 @@
+[
+ {
+  "file": "ar-overview.png",
+  "path": ".",
+  "width": 1440,
+  "height": 2200,
+  "full": 2597
+ },
+ {
+  "file": "ar-overview-b.png",
+  "path": ".",
+  "width": 1440,
+  "height": 1600,
+  "full": 2597
+ },
+ {
+  "file": "ar-series.png",
+  "path": ".",
+  "width": 1440,
+  "height": 1796,
+  "full": 1796
+ },
+ {
+  "file": "ar-compare.png",
+  "path": ".",
+  "width": 1440,
+  "height": 2200,
+  "full": 2412
+ },
+ {
+  "file": "ar-simulate.png",
+  "path": ".",
+  "width": 1440,
+  "height": 2045,
+  "full": 2045
+ },
+ {
+  "file": "ar-analyses.png",
+  "path": ".",
+  "width": 1440,
+  "height": 2000,
+  "full": 39279
+ },
+ {
+  "file": "ar-analyses-b.png",
+  "path": ".",
+  "width": 1440,
+  "height": 1600,
+  "full": 39279
+ },
+ {
+  "file": "ar-sources.png",
+  "path": ".",
+  "width": 1440,
+  "height": 2200,
+  "full": 4200
+ },
+ {
+  "file": "en-overview.png",
+  "path": ".",
+  "width": 1440,
+  "height": 2200,
+  "full": 2760
+ },
+ {
+  "file": "en-overview-b.png",
+  "path": ".",
+  "width": 1440,
+  "height": 1600,
+  "full": 2760
+ },
+ {
+  "file": "en-series.png",
+  "path": ".",
+  "width": 1440,
+  "height": 1854,
+  "full": 1854
+ },
+ {
+  "file": "en-compare.png",
+  "path": ".",
+  "width": 1440,
+  "height": 2200,
+  "full": 2486
+ },
+ {
+  "file": "en-simulate.png",
+  "path": ".",
+  "width": 1440,
+  "height": 2101,
+  "full": 2101
+ },
+ {
+  "file": "en-analyses.png",
+  "path": ".",
+  "width": 1440,
+  "height": 2000,
+  "full": 40837
+ },
+ {
+  "file": "en-analyses-b.png",
+  "path": ".",
+  "width": 1440,
+  "height": 1600,
+  "full": 40837
+ },
+ {
+  "file": "en-sources.png",
+  "path": ".",
+  "width": 1440,
+  "height": 2200,
+  "full": 4487
+ }
+]

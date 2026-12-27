@@ -1,0 +1,30 @@
+[
+ {
+  "f": "ar-compare.png",
+  "path": ".",
+  "width": 1440,
+  "height": 2400,
+  "full": 2412
+ },
+ {
+  "f": "ar-simulate.png",
+  "path": ".",
+  "width": 1440,
+  "height": 2045,
+  "full": 2045
+ },
+ {
+  "f": "en-compare.png",
+  "path": ".",
+  "width": 1440,
+  "height": 2400,
+  "full": 2486
+ },
+ {
+  "f": "en-simulate.png",
+  "path": ".",
+  "width": 1440,
+  "height": 2100,
+  "full": 2101
+ }
+]

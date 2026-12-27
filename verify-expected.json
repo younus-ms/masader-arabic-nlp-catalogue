@@ -1,0 +1,182 @@
+{
+ "commit": "84252569c52d83a3aada8eff3dcf206d01f4bcf6",
+ "records": 1164,
+ "figures": {
+  "F1": {
+   "value": 57,
+   "label": "records whose Dialect field is Egypt"
+  },
+  "F2": {
+   "value": 57,
+   "label": "same, shown on the wider-definition card"
+  },
+  "F3": {
+   "value": 127,
+   "label": "records naming Egypt in Dialect or sub-dialects"
+  },
+  "F9": {
+   "value": 39,
+   "label": "records with an Egyptian affiliation"
+  },
+  "F10": {
+   "value": 296.0,
+   "label": "Egyptian audio hours (unit = hours)"
+  },
+  "F13": {
+   "value": 45.8,
+   "label": "mean records/year 2015-2019"
+  },
+  "F14": {
+   "value": 117.2,
+   "label": "mean records/year 2021-2025"
+  },
+  "F16": {
+   "value": 111,
+   "label": "records published up to 2010"
+  },
+  "F17": {
+   "value": 95,
+   "label": "records published in 2020"
+  },
+  "F19": {
+   "value": 2021.0,
+   "label": "median publication year"
+  },
+  "F20": {
+   "value": 755,
+   "label": "records with Language = ar"
+  },
+  "F21": {
+   "value": 598,
+   "label": "records with Dialect = modern standard"
+  },
+  "F22": {
+   "value": 17,
+   "label": "Arabic countries with at least one record"
+  },
+  "F23": {
+   "value": 6,
+   "label": "Arabic countries with none"
+  },
+  "F24": {
+   "value": 1071,
+   "label": "records in Arabic script"
+  },
+  "F25": {
+   "value": 77,
+   "label": "records marked tokenized"
+  },
+  "F26": {
+   "value": 45.73991031390135,
+   "label": "multilingual share 2001-2015 (%)"
+  },
+  "F27": {
+   "value": 45244.52,
+   "label": "audio hours, whole catalogue"
+  },
+  "F28": {
+   "value": 521184440326.35,
+   "label": "tokens, whole catalogue"
+  },
+  "F29": {
+   "value": 5,
+   "label": "records with Volume = 0"
+  },
+  "F30": {
+   "value": 4686910.428819444,
+   "label": "mean sentences excluding the zeros"
+  },
+  "F31": {
+   "value": 344,
+   "label": "records with splits"
+  },
+  "F32": {
+   "value": 27,
+   "label": "records marked partial"
+  },
+  "F33": {
+   "value": 1537,
+   "label": "task declarations, total"
+  },
+  "F34": {
+   "value": 590,
+   "label": "task declarations in the top five"
+  },
+  "F35": {
+   "value": 941,
+   "label": "records with exactly one task"
+  },
+  "F36": {
+   "value": 23,
+   "label": "tasks appearing in exactly one record"
+  },
+  "F37": {
+   "value": 801,
+   "label": "records in domain general"
+  },
+  "F38": {
+   "value": 326,
+   "label": "records with licence unknown"
+  },
+  "F39": {
+   "value": 183,
+   "label": "records under the LDC agreement"
+  },
+  "F40": {
+   "value": 391,
+   "label": "free and commercial-allowed"
+  },
+  "F41": {
+   "value": 640,
+   "label": "records on GitHub/HuggingFace/GitLab"
+  },
+  "F42": {
+   "value": 638,
+   "label": "records with a HuggingFace link"
+  },
+  "F43": {
+   "value": 12,
+   "label": "Egyptian free and commercial-allowed"
+  },
+  "F45": {
+   "value": 130,
+   "label": "records whose provider is multiple institutions"
+  },
+  "F46": {
+   "value": 137,
+   "label": "records with no provider"
+  },
+  "F47": {
+   "value": 870,
+   "label": "records with an affiliation"
+  },
+  "F48": {
+   "value": 370,
+   "label": "records derived from other data"
+  },
+  "F49": {
+   "value": 41,
+   "label": "links shared by more than one record"
+  },
+  "F50": {
+   "value": 8,
+   "label": "sub-dialect lists that do not add up"
+  },
+  "F51": {
+   "value": 57,
+   "label": "records above the schema's 2025 ceiling"
+  },
+  "F52": {
+   "value": 8,
+   "label": "records with more than five tasks"
+  },
+  "F53": {
+   "value": 2,
+   "label": "records whose unit cannot describe their form"
+  },
+  "F54": {
+   "value": 1164,
+   "label": "records in the snapshot"
+  }
+ }
+}

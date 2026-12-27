@@ -1,0 +1,96 @@
+{
+ "checked": 44,
+ "matched": 44,
+ "failed": [],
+ "errors": [],
+ "clicks": 76,
+ "screens": {
+  "ar:overview": {
+   "chars": 7769,
+   "charts": 1,
+   "tables": 1,
+   "explains": 13
+  },
+  "ar:series": {
+   "chars": 3937,
+   "charts": 1,
+   "tables": 1,
+   "explains": 6
+  },
+  "ar:compare": {
+   "chars": 3799,
+   "charts": 1,
+   "tables": 1,
+   "explains": 5
+  },
+  "ar:simulate": {
+   "chars": 4204,
+   "charts": 1,
+   "tables": 1,
+   "explains": 5
+  },
+  "ar:analyses": {
+   "chars": 91208,
+   "charts": 14,
+   "tables": 39,
+   "explains": 104
+  },
+  "ar:sources": {
+   "chars": 12237,
+   "charts": 0,
+   "tables": 0,
+   "explains": 24
+  },
+  "en:overview": {
+   "chars": 10268,
+   "charts": 1,
+   "tables": 1,
+   "explains": 13
+  },
+  "en:series": {
+   "chars": 4773,
+   "charts": 1,
+   "tables": 1,
+   "explains": 6
+  },
+  "en:compare": {
+   "chars": 4593,
+   "charts": 1,
+   "tables": 1,
+   "explains": 5
+  },
+  "en:simulate": {
+   "chars": 5436,
+   "charts": 1,
+   "tables": 1,
+   "explains": 5
+  },
+  "en:analyses": {
+   "chars": 112082,
+   "charts": 14,
+   "tables": 39,
+   "explains": 104
+  },
+  "en:sources": {
+   "chars": 15963,
+   "charts": 0,
+   "tables": 0,
+   "explains": 24
+  }
+ },
+ "langs": {
+  "ar": {
+   "printed": 69,
+   "cards": 101,
+   "complete": 101,
+   "explains": 104
+  },
+  "en": {
+   "printed": 69,
+   "cards": 101,
+   "complete": 101,
+   "explains": 104
+  }
+ },
+ "ok": true
+}
