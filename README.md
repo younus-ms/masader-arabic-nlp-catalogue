@@ -2,6 +2,9 @@
 
 ![لقطة من البرنامج / Screenshot](shots/en-overview-b.png)
 
+**أسئلة يجيبها:** كم مجموعة بيانات عربية متاحة فعلًا؟ وأي اللهجات أقل تغطية؟
+**Questions it answers:** How many Arabic datasets are actually available, and which dialects are least covered?
+
 ### تطبيق تحليل من كتالوج البيانات العربية (مصادر / ARBML) — ملف HTML واحد يعمل بدون إنترنت
 
 **الملف:** `Masader.html` (حوالي 1.2 ميجابايت، البيانات مخزّنة جواه). افتحه بالدبل كليك، مفيش تثبيت ومفيش إنترنت.
@@ -79,3 +82,19 @@ screenshots/          real screenshots, both languages
 LOG.md                what was done, in order, with the numbers
 CODE-GUIDE.md         how the app is built, part by part
 ```
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+# ثم افتح http://localhost:8000/Masader.html في المتصفح
+```
+
+نفس الخطوات من شِل: السكربت يبدأ سيرفر محلي على المنفذ 8000 (غيّره بـ `PORT=9000 bash run.sh`).
+
+```bash
+bash run.sh
+# then open http://localhost:8000/Masader.html in the browser
+```
+
+The same steps from a shell: the script starts a local server on port 8000 (change it with `PORT=9000 bash run.sh`).
